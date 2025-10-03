@@ -1,0 +1,5 @@
+{"timestamp": "2025-10-03T11:57:04", "level": "INFO", "module": "market_orders", "message": "Placing MARKET order: BUY 0.01 BTCUSDT", "data": {"symbol": "BTCUSDT", "side": "BUY", "quantity": 0.01}}
+{"timestamp": "2025-10-03T12:04:36", "level": "INFO", "module": "limit_orders", "message": "Placing LIMIT order: SELL 0.001 BTCUSDT at 600000.0", "data": {"symbol": "BTCUSDT", "side": "SELL", "quantity": 0.001, "price": 600000.0}}
+{"timestamp": "2025-10-03T12:05:51", "level": "INFO", "module": "market_orders", "message": "Placing MARKET order: BUY 0.001 ETHUSDT", "data": {"symbol": "ETHUSDT", "side": "BUY", "quantity": 0.001}}
+{"timestamp": "2025-10-03T12:35:57", "level": "INFO", "module": "market_orders", "message": "Placing MARKET order: BUY 0.001 ETHUSDT", "data": {"symbol": "ETHUSDT", "side": "BUY", "quantity": 0.001}}
+{"timestamp": "2025-10-03T12:36:28", "level": "INFO", "module": "limit_orders", "message": "Placing LIMIT order: SELL 0.002 BTCUSDT at 70000.0", "data": {"symbol": "BTCUSDT", "side": "SELL", "quantity": 0.002, "price": 70000.0}}

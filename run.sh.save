@@ -1,0 +1,11 @@
+#!/bin/bash
+# Activate virtual environment
+source venv/bin/activate
+
+# Run cli.py
+python3 cli.py
+
+# Deactivate virtual environment (optional)
+deactivate
+
+
